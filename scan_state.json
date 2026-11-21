@@ -1,10 +1,10 @@
 {
-  "run_date": "2026-11-14",
+  "run_date": "2026-11-21",
   "script_version": "2026.10.15-bp30e",
   "markets": {
     "Silver": {
       "bias": "Bullish",
-      "cot_lit": 4,
+      "cot_lit": 5,
       "season_window": "10 Nov \u2013 26 Nov \u00b7 16d \u00b7 sharp \u00b7 73% \u00b7 11 of 15 \u00b7 -2.1%",
       "season_strength": "MODERATE",
       "qualifying_rows": 1,
@@ -12,31 +12,59 @@
       "peer_relation": {
         "peer": "Gold",
         "badge": "same",
-        "evidence": "empty",
-        "streak": 2
-      }
-    },
-    "NZDUSD": {
-      "bias": "Bullish",
-      "cot_lit": 5,
-      "season_window": "10 Dec \u2013 20 Dec \u00b7 10d \u00b7 sharp \u00b7 73% \u00b7 11 of 15 \u00b7 -0.6%",
-      "season_strength": "MODERATE",
-      "qualifying_rows": 1,
-      "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow tempers conviction",
-      "peer_relation": {
-        "peer": "AUDUSD",
-        "badge": "same",
-        "evidence": "mixed",
-        "streak": 2
+        "evidence": "opposite",
+        "streak": 1
       }
     },
     "Cocoa": {
       "bias": "Bullish",
-      "cot_lit": 1,
+      "cot_lit": 4,
       "season_window": "17 Dec \u2013 04 Jan \u00b7 18d \u00b7 sharp \u00b7 87% \u00b7 13 of 15 \u00b7 -1.8%",
       "season_strength": "STRONG",
-      "qualifying_rows": 0,
+      "qualifying_rows": 1,
       "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow tempers conviction"
+    },
+    "GBPUSD": {
+      "bias": "Bearish",
+      "cot_lit": 1,
+      "season_window": "18 Nov \u2013 13 Dec \u00b7 25d \u00b7 mid-length \u00b7 80% \u00b7 12 of 15 \u00b7 +0.9%",
+      "season_strength": "MODERATE",
+      "qualifying_rows": 0,
+      "combined": "Flow-led Bearish \u2022 relative value bullish \u2022 calendar flow tempers conviction",
+      "peer_relation": {
+        "peer": "EURUSD",
+        "badge": "opposite",
+        "evidence": "empty",
+        "streak": 1
+      }
+    },
+    "Gold": {
+      "bias": "Bullish",
+      "cot_lit": 4,
+      "season_window": "11 Nov \u2013 30 Nov \u00b7 19d \u00b7 sharp \u00b7 73% \u00b7 11 of 15 \u00b7 -1.2%",
+      "season_strength": "MODERATE",
+      "qualifying_rows": 1,
+      "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction",
+      "peer_relation": {
+        "peer": "Silver",
+        "badge": "same",
+        "evidence": "opposite",
+        "streak": 1
+      }
+    },
+    "Corn": {
+      "bias": "Neutral",
+      "cot_lit": 0,
+      "season_window": "19 Nov \u2013 28 Dec \u00b7 39d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.4%",
+      "season_strength": "STRONG",
+      "qualifying_rows": 0,
+      "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now \u2022 relative value aligned",
+      "peer_relation": {
+        "peer": "Wheat (KC)",
+        "badge": "unread",
+        "evidence": "same",
+        "streak": 4
+      }
     },
     "Heating Oil": {
       "bias": "Bullish",
@@ -48,8 +76,8 @@
       "peer_relation": {
         "peer": "WTI Crude",
         "badge": "same",
-        "evidence": "empty",
-        "streak": 3
+        "evidence": "opposite",
+        "streak": 1
       }
     },
     "EURUSD": {
@@ -61,22 +89,22 @@
       "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow confirms",
       "peer_relation": {
         "peer": "GBPUSD",
-        "badge": "same",
-        "evidence": "same",
-        "streak": 3
+        "badge": "opposite",
+        "evidence": "empty",
+        "streak": 1
       }
     },
-    "GBPUSD": {
+    "USDJPY": {
       "bias": "Bullish",
-      "cot_lit": 2,
-      "season_window": "18 Nov \u2013 12 Dec \u00b7 24d \u00b7 mid-length \u00b7 80% \u00b7 12 of 15 \u00b7 +0.9%",
+      "cot_lit": 4,
+      "season_window": "10 Nov \u2013 15 Dec \u00b7 35d \u00b7 mid-length \u00b7 73% \u00b7 11 of 15 \u00b7 +1.0%",
       "season_strength": "MODERATE",
       "qualifying_rows": 1,
       "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow confirms",
       "peer_relation": {
-        "peer": "EURUSD",
+        "peer": "USDCHF",
         "badge": "same",
-        "evidence": "same",
+        "evidence": "empty",
         "streak": 3
       }
     },
@@ -90,8 +118,22 @@
       "peer_relation": {
         "peer": "NZDUSD",
         "badge": "same",
-        "evidence": "mixed",
-        "streak": 2
+        "evidence": "same",
+        "streak": 1
+      }
+    },
+    "NZDUSD": {
+      "bias": "Bullish",
+      "cot_lit": 5,
+      "season_window": "21 Dec \u2013 29 Dec \u00b7 8d \u00b7 sharp \u00b7 93% \u00b7 14 of 15 \u00b7 +0.6%",
+      "season_strength": "STRONG",
+      "qualifying_rows": 1,
+      "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow confirms",
+      "peer_relation": {
+        "peer": "AUDUSD",
+        "badge": "same",
+        "evidence": "same",
+        "streak": 1
       }
     },
     "Natural Gas": {
@@ -104,8 +146,8 @@
     },
     "USDCHF": {
       "bias": "Bullish",
-      "cot_lit": 3,
-      "season_window": "25 Nov \u2013 23 Jan \u00b7 59d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 -2.3%",
+      "cot_lit": 4,
+      "season_window": "25 Nov \u2013 22 Jan \u00b7 58d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 -2.3%",
       "season_strength": "STRONG",
       "qualifying_rows": 1,
       "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction",
@@ -113,113 +155,87 @@
         "peer": "USDJPY",
         "badge": "same",
         "evidence": "empty",
-        "streak": 2
+        "streak": 3
       }
+    },
+    "USDCAD": {
+      "bias": "Bullish",
+      "cot_lit": 1,
+      "season_window": "21 Dec \u2013 31 Dec \u00b7 10d \u00b7 sharp \u00b7 80% \u00b7 12 of 15 \u00b7 -0.5%",
+      "season_strength": "MODERATE",
+      "qualifying_rows": 1,
+      "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction"
     },
     "Platinum": {
       "bias": "Bullish",
       "cot_lit": 5,
-      "season_window": "02 Dec \u2013 23 Jan \u00b7 52d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 +8.2%",
+      "season_window": "07 Dec \u2013 24 Jan \u00b7 48d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 +8.1%",
       "season_strength": "STRONG",
       "qualifying_rows": 1,
       "combined": "Flow-led Bullish \u2022 calendar flow confirms",
       "peer_relation": {
         "peer": "Palladium",
         "badge": "same",
-        "evidence": "mixed",
-        "streak": 3
+        "evidence": "same",
+        "streak": 1
       }
     },
     "WTI Crude": {
       "bias": "Bullish",
-      "cot_lit": 3,
-      "season_window": "02 Dec \u2013 15 Jan \u00b7 44d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 +2.5%",
+      "cot_lit": 5,
+      "season_window": "02 Dec \u2013 17 Jan \u00b7 46d \u00b7 broad \u00b7 87% \u00b7 13 of 15 \u00b7 +2.5%",
       "season_strength": "STRONG",
       "qualifying_rows": 1,
       "combined": "Flow-led Bullish \u2022 calendar flow confirms",
       "peer_relation": {
         "peer": "Heating Oil",
         "badge": "same",
-        "evidence": "empty",
-        "streak": 3
-      }
-    },
-    "Gold": {
-      "bias": "Bullish",
-      "cot_lit": 2,
-      "season_window": "30 Oct \u2013 24 Nov \u00b7 25d \u00b7 mid-length \u00b7 73% \u00b7 11 of 15 \u00b7 -1.4%",
-      "season_strength": "MODERATE",
-      "qualifying_rows": 0,
-      "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction",
-      "peer_relation": {
-        "peer": "Silver",
-        "badge": "same",
-        "evidence": "empty",
-        "streak": 2
-      }
-    },
-    "DXY": {
-      "bias": "Bearish",
-      "cot_lit": 3,
-      "season_window": "25 Nov \u2013 22 Jan \u00b7 58d \u00b7 broad \u00b7 80% \u00b7 12 of 15 \u00b7 -0.7%",
-      "season_strength": "MODERATE",
-      "qualifying_rows": 0,
-      "combined": "Flow-led Bearish \u2022 relative value aligned \u2022 calendar flow confirms",
-      "peer_relation": {
-        "peer": "EURUSD",
-        "badge": "opposite",
-        "evidence": "empty",
-        "streak": 4
-      }
-    },
-    "USDJPY": {
-      "bias": "Bullish",
-      "cot_lit": 4,
-      "season_window": "30 Oct \u2013 16 Nov \u00b7 17d \u00b7 sharp \u00b7 87% \u00b7 13 of 15 \u00b7 +1.0%",
-      "season_strength": "MODERATE",
-      "qualifying_rows": 1,
-      "combined": "Flow-led Bullish \u2022 calendar flow confirms",
-      "peer_relation": {
-        "peer": "USDCHF",
-        "badge": "same",
-        "evidence": "empty",
-        "streak": 2
+        "evidence": "opposite",
+        "streak": 1
       }
     },
     "Sugar": {
       "bias": "Bearish",
-      "cot_lit": 4,
-      "season_window": "17 Nov \u2013 16 Dec \u00b7 29d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 -4.9%",
+      "cot_lit": 3,
+      "season_window": "18 Nov \u2013 17 Dec \u00b7 29d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 -5.5%",
       "season_strength": "STRONG",
       "qualifying_rows": 0,
-      "combined": "Flow-led Bearish \u2022 relative value aligned \u2022 calendar flow confirms",
+      "combined": "Flow-led Bearish \u2022 relative value bullish \u2022 calendar flow confirms",
       "peer_relation": {
         "peer": "Coffee",
         "badge": "opposite",
-        "evidence": "empty",
-        "streak": 2
+        "evidence": "mixed",
+        "streak": 1
       }
     },
-    "USDCAD": {
-      "bias": "Bullish",
-      "cot_lit": 2,
-      "season_window": "11 Nov \u2013 24 Nov \u00b7 13d \u00b7 sharp \u00b7 80% \u00b7 12 of 15 \u00b7 +0.3%",
-      "season_strength": "MODERATE",
+    "Dow Jones": {
+      "bias": "n/a",
+      "cot_lit": 0,
+      "season_window": "20 Nov \u2013 01 Dec \u00b7 11d \u00b7 sharp \u00b7 93% \u00b7 14 of 15 \u00b7 +1.3%",
+      "season_strength": "STRONG",
       "qualifying_rows": 1,
-      "combined": "Flow-led Bullish \u2022 calendar flow confirms"
+      "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now \u2022 relative value aligned"
     },
     "Copper": {
       "bias": "Bullish",
-      "cot_lit": 2,
-      "season_window": "13 Nov \u2013 16 Jan \u00b7 64d \u00b7 broad \u00b7 87% \u00b7 13 of 15 \u00b7 +4.0%",
+      "cot_lit": 4,
+      "season_window": "23 Nov \u2013 30 Jan \u00b7 68d \u00b7 broad \u00b7 87% \u00b7 13 of 15 \u00b7 +4.2%",
       "season_strength": "STRONG",
       "qualifying_rows": 1,
       "combined": "Flow-led Bullish \u2022 calendar flow confirms"
+    },
+    "Cotton": {
+      "bias": "Bullish",
+      "cot_lit": 1,
+      "season_window": "20 Nov \u2013 25 Jan \u00b7 66d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 +5.6%",
+      "season_strength": "STRONG",
+      "qualifying_rows": 0,
+      "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow confirms"
     },
     "Wheat (KC)": {
       "bias": "Bullish",
       "cot_lit": 2,
-      "season_window": "03 Nov \u2013 09 Dec \u00b7 36d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 -3.4%",
+      "season_window": "06 Nov \u2013 09 Dec \u00b7 33d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 -3.8%",
       "season_strength": "STRONG",
       "qualifying_rows": 0,
       "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction",
@@ -227,7 +243,7 @@
         "peer": "Corn",
         "badge": "unread",
         "evidence": "same",
-        "streak": 3
+        "streak": 4
       }
     },
     "Palladium": {
@@ -240,14 +256,30 @@
       "peer_relation": {
         "peer": "Platinum",
         "badge": "same",
-        "evidence": "mixed",
-        "streak": 3
+        "evidence": "same",
+        "streak": 1
       }
+    },
+    "Nasdaq 100": {
+      "bias": "n/a",
+      "cot_lit": 0,
+      "season_window": "18 Nov \u2013 10 Dec \u00b7 22d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +1.5%",
+      "season_strength": "STRONG",
+      "qualifying_rows": 0,
+      "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now \u2022 relative value aligned"
     },
     "Nikkei 225": {
       "bias": "n/a",
       "cot_lit": 0,
-      "season_window": "30 Oct \u2013 15 Nov \u00b7 16d \u00b7 sharp \u00b7 87% \u00b7 13 of 15 \u00b7 +2.5%",
+      "season_window": "20 Nov \u2013 01 Dec \u00b7 11d \u00b7 sharp \u00b7 87% \u00b7 13 of 15 \u00b7 +0.7%",
+      "season_strength": "STRONG",
+      "qualifying_rows": 0,
+      "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now \u2022 relative value aligned"
+    },
+    "S&P 500": {
+      "bias": "n/a",
+      "cot_lit": 0,
+      "season_window": "18 Nov \u2013 08 Dec \u00b7 20d \u00b7 sharp \u00b7 93% \u00b7 14 of 15 \u00b7 +1.3%",
       "season_strength": "STRONG",
       "qualifying_rows": 0,
       "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now \u2022 relative value aligned"
@@ -262,39 +294,47 @@
       "peer_relation": {
         "peer": "Sugar",
         "badge": "opposite",
-        "evidence": "empty",
-        "streak": 2
+        "evidence": "mixed",
+        "streak": 1
       }
     },
-    "Cotton": {
-      "bias": "Bullish",
+    "DXY": {
+      "bias": "Bearish",
       "cot_lit": 1,
-      "season_window": "20 Nov \u2013 25 Jan \u00b7 66d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 +5.6%",
-      "season_strength": "STRONG",
+      "season_window": "25 Nov \u2013 23 Jan \u00b7 59d \u00b7 broad \u00b7 80% \u00b7 12 of 15 \u00b7 -0.7%",
+      "season_strength": "MODERATE",
       "qualifying_rows": 0,
-      "combined": "Flow-led Bullish \u2022 calendar flow confirms"
-    },
-    "Corn": {
-      "bias": "Neutral",
-      "cot_lit": 0,
-      "season_window": "19 Nov \u2013 28 Dec \u00b7 39d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.4%",
-      "season_strength": "STRONG",
-      "qualifying_rows": 0,
-      "combined": "Calendar-led Bullish (flow neutral)",
+      "combined": "Flow-led Bearish \u2022 calendar flow confirms",
       "peer_relation": {
-        "peer": "Wheat (KC)",
-        "badge": "unread",
-        "evidence": "same",
-        "streak": 3
+        "peer": "EURUSD",
+        "badge": "opposite",
+        "evidence": "empty",
+        "streak": 5
       }
     },
-    "Nasdaq 100": {
+    "DAX": {
       "bias": "n/a",
       "cot_lit": 0,
-      "season_window": "18 Nov \u2013 10 Dec \u00b7 22d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +1.5%",
+      "season_window": "04 Dec \u2013 18 Jan \u00b7 45d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.1%",
       "season_strength": "STRONG",
       "qualifying_rows": 0,
-      "combined": "Calendar-led Bullish (flow neutral)"
+      "combined": "Calendar-led Bullish (flow neutral) \u2022 relative value aligned"
+    },
+    "UK 100": {
+      "bias": "n/a",
+      "cot_lit": 0,
+      "season_window": "11 Dec \u2013 24 Jan \u00b7 44d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.1%",
+      "season_strength": "STRONG",
+      "qualifying_rows": 0,
+      "combined": "Calendar-led Bullish (flow neutral) \u2022 relative value aligned"
+    },
+    "Russell 2000": {
+      "bias": "n/a",
+      "cot_lit": 0,
+      "season_window": "-",
+      "season_strength": NaN,
+      "qualifying_rows": 0,
+      "combined": "Relative-value-only Bullish (no valid flow side)"
     },
     "Soybeans": {
       "bias": "Neutral",
@@ -307,58 +347,18 @@
         "peer": "Corn",
         "badge": "unread",
         "evidence": "mixed",
-        "streak": 2
+        "streak": 3
       }
-    },
-    "DAX": {
-      "bias": "n/a",
-      "cot_lit": 0,
-      "season_window": "04 Dec \u2013 15 Jan \u00b7 42d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.2%",
-      "season_strength": "STRONG",
-      "qualifying_rows": 0,
-      "combined": "Calendar-led Bullish (flow neutral)"
-    },
-    "Dow Jones": {
-      "bias": "n/a",
-      "cot_lit": 0,
-      "season_window": "30 Oct \u2013 07 Dec \u00b7 38d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.8%",
-      "season_strength": "STRONG",
-      "qualifying_rows": 0,
-      "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now"
-    },
-    "S&P 500": {
-      "bias": "n/a",
-      "cot_lit": 0,
-      "season_window": "02 Nov \u2013 07 Dec \u00b7 35d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.0%",
-      "season_strength": "STRONG",
-      "qualifying_rows": 0,
-      "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now"
-    },
-    "UK 100": {
-      "bias": "n/a",
-      "cot_lit": 0,
-      "season_window": "20 Nov \u2013 18 Jan \u00b7 59d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 +3.6%",
-      "season_strength": "STRONG",
-      "qualifying_rows": 0,
-      "combined": "Calendar-led Bullish (flow neutral)"
-    },
-    "Russell 2000": {
-      "bias": "n/a",
-      "cot_lit": 0,
-      "season_window": "-",
-      "season_strength": NaN,
-      "qualifying_rows": 0,
-      "combined": "Neutral"
     }
   },
   "baseline": {
-    "run_date": "2026-11-07",
+    "run_date": "2026-11-14",
     "cot_date": "2026-11-03",
     "markets": {
       "Silver": {
         "bias": "Bullish",
         "cot_lit": 4,
-        "season_window": "23 Oct \u2013 08 Dec \u00b7 46d \u00b7 broad \u00b7 73% \u00b7 11 of 15 \u00b7 -1.4%",
+        "season_window": "10 Nov \u2013 26 Nov \u00b7 16d \u00b7 sharp \u00b7 73% \u00b7 11 of 15 \u00b7 -2.1%",
         "season_strength": "MODERATE",
         "qualifying_rows": 1,
         "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow tempers conviction",
@@ -366,36 +366,30 @@
           "peer": "Gold",
           "badge": "same",
           "evidence": "empty",
-          "streak": 1
+          "streak": 2
         }
       },
-      "EURUSD": {
+      "NZDUSD": {
         "bias": "Bullish",
         "cot_lit": 5,
-        "season_window": "27 Oct \u2013 18 Nov \u00b7 22d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 -1.1%",
+        "season_window": "10 Dec \u2013 20 Dec \u00b7 10d \u00b7 sharp \u00b7 73% \u00b7 11 of 15 \u00b7 -0.6%",
         "season_strength": "MODERATE",
         "qualifying_rows": 1,
         "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow tempers conviction",
         "peer_relation": {
-          "peer": "GBPUSD",
+          "peer": "AUDUSD",
           "badge": "same",
-          "evidence": "same",
+          "evidence": "mixed",
           "streak": 2
         }
       },
-      "USDCHF": {
+      "Cocoa": {
         "bias": "Bullish",
-        "cot_lit": 3,
-        "season_window": "25 Nov \u2013 24 Jan \u00b7 60d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 -2.3%",
+        "cot_lit": 1,
+        "season_window": "17 Dec \u2013 04 Jan \u00b7 18d \u00b7 sharp \u00b7 87% \u00b7 13 of 15 \u00b7 -1.8%",
         "season_strength": "STRONG",
-        "qualifying_rows": 1,
-        "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow tempers conviction",
-        "peer_relation": {
-          "peer": "USDJPY",
-          "badge": "same",
-          "evidence": "empty",
-          "streak": 1
-        }
+        "qualifying_rows": 0,
+        "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow tempers conviction"
       },
       "Heating Oil": {
         "bias": "Bullish",
@@ -408,27 +402,27 @@
           "peer": "WTI Crude",
           "badge": "same",
           "evidence": "empty",
-          "streak": 2
+          "streak": 3
         }
       },
-      "Corn": {
-        "bias": "Neutral",
-        "cot_lit": 0,
-        "season_window": "23 Nov \u2013 23 Dec \u00b7 30d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.3%",
-        "season_strength": "STRONG",
-        "qualifying_rows": 0,
-        "combined": "Calendar-led Bullish (flow neutral) \u2022 relative value aligned",
+      "EURUSD": {
+        "bias": "Bullish",
+        "cot_lit": 5,
+        "season_window": "25 Nov \u2013 28 Dec \u00b7 33d \u00b7 mid-length \u00b7 80% \u00b7 12 of 15 \u00b7 +0.9%",
+        "season_strength": "MODERATE",
+        "qualifying_rows": 1,
+        "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow confirms",
         "peer_relation": {
-          "peer": "Wheat (KC)",
-          "badge": "unread",
+          "peer": "GBPUSD",
+          "badge": "same",
           "evidence": "same",
-          "streak": 2
+          "streak": 3
         }
       },
       "GBPUSD": {
         "bias": "Bullish",
         "cot_lit": 2,
-        "season_window": "18 Nov \u2013 13 Dec \u00b7 25d \u00b7 mid-length \u00b7 80% \u00b7 12 of 15 \u00b7 +0.9%",
+        "season_window": "18 Nov \u2013 12 Dec \u00b7 24d \u00b7 mid-length \u00b7 80% \u00b7 12 of 15 \u00b7 +0.9%",
         "season_strength": "MODERATE",
         "qualifying_rows": 1,
         "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow confirms",
@@ -436,6 +430,20 @@
           "peer": "EURUSD",
           "badge": "same",
           "evidence": "same",
+          "streak": 3
+        }
+      },
+      "AUDUSD": {
+        "bias": "Bullish",
+        "cot_lit": 5,
+        "season_window": "17 Dec \u2013 11 Jan \u00b7 25d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 +1.3%",
+        "season_strength": "STRONG",
+        "qualifying_rows": 1,
+        "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow confirms",
+        "peer_relation": {
+          "peer": "NZDUSD",
+          "badge": "same",
+          "evidence": "mixed",
           "streak": 2
         }
       },
@@ -447,52 +455,24 @@
         "qualifying_rows": 1,
         "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction"
       },
-      "AUDUSD": {
+      "USDCHF": {
         "bias": "Bullish",
-        "cot_lit": 5,
-        "season_window": "11 Dec \u2013 20 Dec \u00b7 9d \u00b7 sharp \u00b7 80% \u00b7 12 of 15 \u00b7 -0.7%",
-        "season_strength": "MODERATE",
-        "qualifying_rows": 1,
-        "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction",
-        "peer_relation": {
-          "peer": "NZDUSD",
-          "badge": "same",
-          "evidence": "mixed",
-          "streak": 1
-        }
-      },
-      "NZDUSD": {
-        "bias": "Bullish",
-        "cot_lit": 5,
-        "season_window": "23 Oct \u2013 17 Nov \u00b7 25d \u00b7 mid-length \u00b7 73% \u00b7 11 of 15 \u00b7 -0.2%",
-        "season_strength": "MODERATE",
-        "qualifying_rows": 1,
-        "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction",
-        "peer_relation": {
-          "peer": "AUDUSD",
-          "badge": "same",
-          "evidence": "mixed",
-          "streak": 1
-        }
-      },
-      "Wheat (KC)": {
-        "bias": "Bullish",
-        "cot_lit": 2,
-        "season_window": "02 Nov \u2013 09 Dec \u00b7 37d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 -4.1%",
+        "cot_lit": 3,
+        "season_window": "25 Nov \u2013 23 Jan \u00b7 59d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 -2.3%",
         "season_strength": "STRONG",
-        "qualifying_rows": 0,
-        "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow tempers conviction",
+        "qualifying_rows": 1,
+        "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction",
         "peer_relation": {
-          "peer": "Corn",
-          "badge": "unread",
-          "evidence": "same",
+          "peer": "USDJPY",
+          "badge": "same",
+          "evidence": "empty",
           "streak": 2
         }
       },
       "Platinum": {
         "bias": "Bullish",
         "cot_lit": 5,
-        "season_window": "02 Dec \u2013 05 Jan \u00b7 34d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +5.1%",
+        "season_window": "02 Dec \u2013 23 Jan \u00b7 52d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 +8.2%",
         "season_strength": "STRONG",
         "qualifying_rows": 1,
         "combined": "Flow-led Bullish \u2022 calendar flow confirms",
@@ -500,13 +480,13 @@
           "peer": "Palladium",
           "badge": "same",
           "evidence": "mixed",
-          "streak": 2
+          "streak": 3
         }
       },
       "WTI Crude": {
         "bias": "Bullish",
         "cot_lit": 3,
-        "season_window": "02 Dec \u2013 16 Jan \u00b7 45d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 +2.5%",
+        "season_window": "02 Dec \u2013 15 Jan \u00b7 44d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 +2.5%",
         "season_strength": "STRONG",
         "qualifying_rows": 1,
         "combined": "Flow-led Bullish \u2022 calendar flow confirms",
@@ -514,27 +494,13 @@
           "peer": "Heating Oil",
           "badge": "same",
           "evidence": "empty",
-          "streak": 2
-        }
-      },
-      "Palladium": {
-        "bias": "Bullish",
-        "cot_lit": 5,
-        "season_window": "29 Oct \u2013 23 Nov \u00b7 25d \u00b7 mid-length \u00b7 73% \u00b7 11 of 15 \u00b7 -2.2%",
-        "season_strength": "MODERATE",
-        "qualifying_rows": 0,
-        "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction",
-        "peer_relation": {
-          "peer": "Platinum",
-          "badge": "same",
-          "evidence": "mixed",
-          "streak": 2
+          "streak": 3
         }
       },
       "Gold": {
         "bias": "Bullish",
         "cot_lit": 2,
-        "season_window": "27 Oct \u2013 14 Dec \u00b7 48d \u00b7 broad \u00b7 80% \u00b7 12 of 15 \u00b7 -1.9%",
+        "season_window": "30 Oct \u2013 24 Nov \u00b7 25d \u00b7 mid-length \u00b7 73% \u00b7 11 of 15 \u00b7 -1.4%",
         "season_strength": "MODERATE",
         "qualifying_rows": 0,
         "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction",
@@ -542,87 +508,99 @@
           "peer": "Silver",
           "badge": "same",
           "evidence": "empty",
-          "streak": 1
+          "streak": 2
         }
       },
-      "Cocoa": {
-        "bias": "Bullish",
-        "cot_lit": 1,
-        "season_window": "30 Oct \u2013 14 Dec \u00b7 45d \u00b7 mid-length \u00b7 73% \u00b7 11 of 15 \u00b7 +3.1%",
+      "DXY": {
+        "bias": "Bearish",
+        "cot_lit": 3,
+        "season_window": "25 Nov \u2013 22 Jan \u00b7 58d \u00b7 broad \u00b7 80% \u00b7 12 of 15 \u00b7 -0.7%",
         "season_strength": "MODERATE",
         "qualifying_rows": 0,
-        "combined": "Flow-led Bullish \u2022 relative value aligned \u2022 calendar flow confirms"
+        "combined": "Flow-led Bearish \u2022 relative value aligned \u2022 calendar flow confirms",
+        "peer_relation": {
+          "peer": "EURUSD",
+          "badge": "opposite",
+          "evidence": "empty",
+          "streak": 4
+        }
       },
       "USDJPY": {
         "bias": "Bullish",
         "cot_lit": 4,
-        "season_window": "23 Oct \u2013 17 Nov \u00b7 25d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 +1.4%",
-        "season_strength": "STRONG",
+        "season_window": "30 Oct \u2013 16 Nov \u00b7 17d \u00b7 sharp \u00b7 87% \u00b7 13 of 15 \u00b7 +1.0%",
+        "season_strength": "MODERATE",
         "qualifying_rows": 1,
         "combined": "Flow-led Bullish \u2022 calendar flow confirms",
         "peer_relation": {
           "peer": "USDCHF",
           "badge": "same",
           "evidence": "empty",
-          "streak": 1
+          "streak": 2
+        }
+      },
+      "Sugar": {
+        "bias": "Bearish",
+        "cot_lit": 4,
+        "season_window": "17 Nov \u2013 16 Dec \u00b7 29d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 -4.9%",
+        "season_strength": "STRONG",
+        "qualifying_rows": 0,
+        "combined": "Flow-led Bearish \u2022 relative value aligned \u2022 calendar flow confirms",
+        "peer_relation": {
+          "peer": "Coffee",
+          "badge": "opposite",
+          "evidence": "empty",
+          "streak": 2
         }
       },
       "USDCAD": {
         "bias": "Bullish",
         "cot_lit": 2,
-        "season_window": "23 Oct \u2013 17 Nov \u00b7 25d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +0.7%",
-        "season_strength": "STRONG",
+        "season_window": "11 Nov \u2013 24 Nov \u00b7 13d \u00b7 sharp \u00b7 80% \u00b7 12 of 15 \u00b7 +0.3%",
+        "season_strength": "MODERATE",
         "qualifying_rows": 1,
         "combined": "Flow-led Bullish \u2022 calendar flow confirms"
-      },
-      "DXY": {
-        "bias": "Bearish",
-        "cot_lit": 3,
-        "season_window": "23 Oct \u2013 15 Nov \u00b7 23d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 +0.8%",
-        "season_strength": "MODERATE",
-        "qualifying_rows": 0,
-        "combined": "Flow-led Bearish \u2022 calendar flow tempers conviction",
-        "peer_relation": {
-          "peer": "EURUSD",
-          "badge": "opposite",
-          "evidence": "empty",
-          "streak": 3
-        }
       },
       "Copper": {
         "bias": "Bullish",
         "cot_lit": 2,
-        "season_window": "23 Nov \u2013 01 Feb \u00b7 70d \u00b7 broad \u00b7 87% \u00b7 13 of 15 \u00b7 +4.2%",
+        "season_window": "13 Nov \u2013 16 Jan \u00b7 64d \u00b7 broad \u00b7 87% \u00b7 13 of 15 \u00b7 +4.0%",
         "season_strength": "STRONG",
         "qualifying_rows": 1,
         "combined": "Flow-led Bullish \u2022 calendar flow confirms"
       },
-      "Soybeans": {
-        "bias": "Neutral",
-        "cot_lit": 0,
-        "season_window": "09 Dec \u2013 16 Dec \u00b7 7d \u00b7 sharp \u00b7 80% \u00b7 12 of 15 \u00b7 -0.5%",
-        "season_strength": "MODERATE",
+      "Wheat (KC)": {
+        "bias": "Bullish",
+        "cot_lit": 2,
+        "season_window": "03 Nov \u2013 09 Dec \u00b7 36d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 -3.4%",
+        "season_strength": "STRONG",
         "qualifying_rows": 0,
-        "combined": "Relative-value-only Bullish (no valid flow side)",
+        "combined": "Flow-led Bullish \u2022 calendar flow tempers conviction",
         "peer_relation": {
           "peer": "Corn",
           "badge": "unread",
-          "evidence": "mixed",
-          "streak": 1
+          "evidence": "same",
+          "streak": 3
         }
       },
-      "Nasdaq 100": {
-        "bias": "n/a",
-        "cot_lit": 0,
-        "season_window": "27 Oct \u2013 10 Dec \u00b7 44d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.7%",
+      "Palladium": {
+        "bias": "Bullish",
+        "cot_lit": 5,
+        "season_window": "17 Dec \u2013 21 Jan \u00b7 35d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 +4.9%",
         "season_strength": "STRONG",
         "qualifying_rows": 0,
-        "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now \u2022 relative value aligned"
+        "combined": "Flow-led Bullish \u2022 calendar flow confirms",
+        "peer_relation": {
+          "peer": "Platinum",
+          "badge": "same",
+          "evidence": "mixed",
+          "streak": 3
+        }
       },
       "Nikkei 225": {
         "bias": "n/a",
         "cot_lit": 0,
-        "season_window": "27 Oct \u2013 17 Nov \u00b7 21d \u00b7 sharp \u00b7 93% \u00b7 14 of 15 \u00b7 +3.7%",
+        "season_window": "30 Oct \u2013 15 Nov \u00b7 16d \u00b7 sharp \u00b7 87% \u00b7 13 of 15 \u00b7 +2.5%",
         "season_strength": "STRONG",
         "qualifying_rows": 0,
         "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now \u2022 relative value aligned"
@@ -638,21 +616,7 @@
           "peer": "Sugar",
           "badge": "opposite",
           "evidence": "empty",
-          "streak": 1
-        }
-      },
-      "Sugar": {
-        "bias": "Bearish",
-        "cot_lit": 4,
-        "season_window": "27 Oct \u2013 11 Dec \u00b7 45d \u00b7 mid-length \u00b7 87% \u00b7 13 of 15 \u00b7 -4.8%",
-        "season_strength": "STRONG",
-        "qualifying_rows": 0,
-        "combined": "Flow-led Bearish \u2022 calendar flow confirms",
-        "peer_relation": {
-          "peer": "Coffee",
-          "badge": "opposite",
-          "evidence": "empty",
-          "streak": 1
+          "streak": 2
         }
       },
       "Cotton": {
@@ -663,29 +627,65 @@
         "qualifying_rows": 0,
         "combined": "Flow-led Bullish \u2022 calendar flow confirms"
       },
+      "Corn": {
+        "bias": "Neutral",
+        "cot_lit": 0,
+        "season_window": "19 Nov \u2013 28 Dec \u00b7 39d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.4%",
+        "season_strength": "STRONG",
+        "qualifying_rows": 0,
+        "combined": "Calendar-led Bullish (flow neutral)",
+        "peer_relation": {
+          "peer": "Wheat (KC)",
+          "badge": "unread",
+          "evidence": "same",
+          "streak": 3
+        }
+      },
+      "Nasdaq 100": {
+        "bias": "n/a",
+        "cot_lit": 0,
+        "season_window": "18 Nov \u2013 10 Dec \u00b7 22d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +1.5%",
+        "season_strength": "STRONG",
+        "qualifying_rows": 0,
+        "combined": "Calendar-led Bullish (flow neutral)"
+      },
+      "Soybeans": {
+        "bias": "Neutral",
+        "cot_lit": 0,
+        "season_window": "09 Dec \u2013 16 Dec \u00b7 7d \u00b7 sharp \u00b7 80% \u00b7 12 of 15 \u00b7 -0.5%",
+        "season_strength": "MODERATE",
+        "qualifying_rows": 0,
+        "combined": "Neutral",
+        "peer_relation": {
+          "peer": "Corn",
+          "badge": "unread",
+          "evidence": "mixed",
+          "streak": 2
+        }
+      },
       "DAX": {
         "bias": "n/a",
         "cot_lit": 0,
-        "season_window": "23 Nov \u2013 11 Jan \u00b7 49d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 +3.9%",
+        "season_window": "04 Dec \u2013 15 Jan \u00b7 42d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.2%",
         "season_strength": "STRONG",
         "qualifying_rows": 0,
-        "combined": "Calendar-led Bullish (flow neutral) \u2022 relative value aligned"
+        "combined": "Calendar-led Bullish (flow neutral)"
       },
       "Dow Jones": {
         "bias": "n/a",
         "cot_lit": 0,
-        "season_window": "27 Oct \u2013 07 Dec \u00b7 41d \u00b7 mid-length \u00b7 100% \u00b7 15 of 15 \u00b7 +4.1%",
+        "season_window": "30 Oct \u2013 07 Dec \u00b7 38d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.8%",
         "season_strength": "STRONG",
         "qualifying_rows": 0,
-        "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now \u2022 relative value aligned"
+        "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now"
       },
       "S&P 500": {
         "bias": "n/a",
         "cot_lit": 0,
-        "season_window": "27 Oct \u2013 07 Dec \u00b7 41d \u00b7 mid-length \u00b7 100% \u00b7 15 of 15 \u00b7 +3.4%",
+        "season_window": "02 Nov \u2013 07 Dec \u00b7 35d \u00b7 mid-length \u00b7 93% \u00b7 14 of 15 \u00b7 +3.0%",
         "season_strength": "STRONG",
         "qualifying_rows": 0,
-        "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now \u2022 relative value aligned"
+        "combined": "Calendar-led Bullish (flow neutral) \u2022 window live now"
       },
       "UK 100": {
         "bias": "n/a",
@@ -693,7 +693,7 @@
         "season_window": "20 Nov \u2013 18 Jan \u00b7 59d \u00b7 broad \u00b7 93% \u00b7 14 of 15 \u00b7 +3.6%",
         "season_strength": "STRONG",
         "qualifying_rows": 0,
-        "combined": "Calendar-led Bullish (flow neutral) \u2022 relative value aligned"
+        "combined": "Calendar-led Bullish (flow neutral)"
       },
       "Russell 2000": {
         "bias": "n/a",
@@ -701,7 +701,7 @@
         "season_window": "-",
         "season_strength": NaN,
         "qualifying_rows": 0,
-        "combined": "Relative-value-only Bullish (no valid flow side)"
+        "combined": "Neutral"
       }
     }
   },
@@ -709,11 +709,11 @@
   "mode": "sunday",
   "price_tickers": 31,
   "price_bars": 6461,
-  "cot_date": "2026-11-03",
-  "cot_status": "stale",
-  "cot_rows": 46179,
+  "cot_date": "2026-11-17",
+  "cot_status": "ok",
+  "cot_rows": 46220,
   "chart_markets": 30,
-  "runtime_sec": 106.5,
+  "runtime_sec": 145.0,
   "markets_scanned": 30,
   "peer_states_count": 18,
   "season_windows_locked": 29
